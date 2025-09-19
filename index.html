@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="main">
+      <input class="Js-cal-input cal-input" placeholder="Calculate" autofocus />
+      <p class="Js-display display"></p>
+      <div class="numsigns">
+        <div class="nums">
+          <button class="Js-btn num btn">7</button>
+          <button class="Js-btn num btn">8</button>
+          <button class="Js-btn num btn">9</button>
+          <button class="Js-btn num btn">5</button>
+          <button class="Js-btn num btn">6</button>
+          <button class="Js-btn num btn">4</button>
+          <button class="Js-btn num btn">3</button>
+          <button class="Js-btn num btn">2</button>
+          <button class="Js-btn num btn">1</button>
+          <button class="Js-btn num btn">0</button>
+          <button class="Js-btn num btn" data-action="clear">C</button>
+          <button class="Js-btn num btn">&#215;</button>
+        </div>
+        <div class="sings">
+          <button class="Js-btn sing btn" data-action="compute-and-append">
+            +
+          </button>
+          <button class="Js-btn sing btn">-</button>
+          <button class="Js-btn sing btn">&#247;</button>
+          <button class="sing btn" data-action="equals">&#61;</button>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
